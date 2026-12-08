@@ -1,5 +1,9 @@
 # The House Always Wins
 
+![Infographic with totals for trades, politicians and reports, and a bar chart of trades per politician](assets/demo.png)
+
+<sub>The top of the infographic built on 13 September 2026, from reports filed 8 to 11 September.</sub>
+
 A tracker for the stock trades that members of the US Congress disclose under the
 STOCK Act. It reads the official filings directly, the House Clerk's PDF reports
 and the Senate's eFD site, and turns them into a CSV of every trade, a markdown
